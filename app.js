@@ -89,6 +89,9 @@ const newItems = [
   ["SI-VIS：英雄之聲", "03/23", "共12集", "6.6萬", "NEW"],
 ];
 
+const allItems = hotItems.concat(newItems);
+const itemByTitle = new Map(allItems.map((item) => [item[0], item]));
+
 const featureItems = [
   ["成為悲劇元兇的最強異端，最後頭目女王為了人民犧牲奉獻 第二季", "第1集", "統計中", "NEW"],
   ["百鬼夜行抄", "第1集", "2986", "UP"],
@@ -264,7 +267,7 @@ function renderTopicSections() {
   wrap.innerHTML = topicSections
     .map((section, sectionIdx) => {
       const sectionItems = section.items.map((name) => {
-        const found = hotItems.concat(newItems).find((item) => item[0] === name);
+        const found = itemByTitle.get(name);
         return found || [name, "2026/01", "共12集", "-", "NEW"];
       });
       return `

@@ -1,11 +1,9 @@
 :root {
-  --bg: #e8e8ec;
   --panel: #ffffff;
   --line: #d5d8df;
   --text: #1f2937;
   --muted: #6b7280;
   --orange: #ff9800;
-  --blue: #5f8ab3;
 }
 
 * {
@@ -71,17 +69,6 @@ a {
   width: 95px;
   height: 30px;
   object-fit: contain;
-}
-
-.brand-badge {
-  display: inline-block;
-  background: linear-gradient(130deg, #ffbf4a, #ff9400);
-  color: #ffffff;
-  border-radius: 6px;
-  padding: 4px 7px;
-  font-size: 18px;
-  font-weight: 800;
-  line-height: 1;
 }
 
 .brand-sub {
@@ -453,19 +440,6 @@ a {
   min-height: 28px;
   display: flex;
   align-items: center;
-}
-
-@media (max-width: 1280px) {
-  .card-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 920px) {
-  .filter-row {
-    flex-direction: row;
-    align-items: center;
-  }
 }
 
 @media (max-width: 600px) {
