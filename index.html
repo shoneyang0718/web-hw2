@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>動畫瘋首頁復刻 - 純 HTML/CSS/JS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="global-bar">
+        <div class="wrap global-inner">
+          <span>巴哈姆特電玩資訊站</span>
+          <span>勇者福利社</span>
+          <span>我要登入</span>
+        </div>
+      </div>
+
+      <div class="masthead wrap">
+        <div class="brand">
+          <img class="brand-logo" src="https://i2.bahamut.com.tw/anime/logo.svg" alt="動畫瘋" />
+          <span class="brand-sub">ani.gamer.com.tw</span>
+        </div>
+        <div class="ad-strip">
+          <img class="header-banner" src="https://imgpoi.com/i/HPJ2C2.jpg" alt="活動橫幅" />
+          <img class="header-banner" src="https://truth.bahamut.com.tw/s01/202603/399e08cc50e118904613f17d26c1b457.JPG" alt="活動橫幅" />
+          <img class="header-banner" src="https://p2.bahamut.com.tw/B/2KU/03/d0b3c8c070e77bff3143c4156a1y4b35.JPG" alt="活動橫幅" />
+        </div>
+      </div>
+
+      <div class="quickbar">
+        <div class="wrap quick-inner">
+          <a href="#" class="app-dl">下載 APP</a>
+          <span class="quick-title">動畫瘋</span>
+          <span class="quick-spacer"></span>
+          <button type="button" class="quick-icon" aria-label="搜尋"><img src="https://i2.bahamut.com.tw/anime/search-icon.svg" alt="搜尋" /></button>
+          <button type="button" class="quick-icon" aria-label="行事曆"><img src="https://i2.bahamut.com.tw/anime/pic-clock.svg" alt="clock" /></button>
+          <button type="button" class="quick-icon" aria-label="熱門"><img src="https://i2.bahamut.com.tw/anime/pic-fire.svg" alt="hot" /></button>
+          <button type="button" class="quick-icon" aria-label="回到巴哈"><img src="https://i2.bahamut.com.tw/anime/baha_s.png" alt="baha" /></button>
+          <button type="button" class="quick-user" aria-label="會員"><img src="https://i2.bahamut.com.tw/none.gif" alt="未登入頭像" />▾</button>
+        </div>
+      </div>
+
+      <nav class="primary-nav">
+        <div class="wrap nav-scroll" id="mainTabs">
+          <button class="nav-tab is-active" type="button">本季新番</button>
+          <button class="nav-tab" type="button">週期表</button>
+          <button class="nav-tab" type="button">依更新日排列</button>
+          <a class="nav-link" href="#">4 月新番節目資訊</a>
+        </div>
+      </nav>
+
+      <div class="seasonal-note">
+        <div class="wrap">【動畫瘋 4 月新番節目資訊】https://gnn.gamer.com.tw/detail.php?sn=302901</div>
+      </div>
+    </header>
+
+    <main>
+      <section class="filter-row wrap">
+        <div class="left">
+          <label>
+            <span>文字篩選</span>
+            <input type="text" placeholder="搜尋作品" id="searchInput" />
+          </label>
+          <button type="button" id="searchBtn">查詢</button>
+        </div>
+        <div class="right">
+          <select>
+            <option>類型：全部</option>
+          </select>
+          <select>
+            <option>排序：熱門</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="feature-strip wrap">
+        <div class="section-head">
+          <h2>本週推薦</h2>
+        </div>
+        <div class="landscape-grid" id="featureGrid"></div>
+      </section>
+
+      <section class="content-section wrap">
+        <div class="section-head compact">
+          <h2>近期熱播</h2>
+        </div>
+        <div class="card-grid" id="hotGrid"></div>
+      </section>
+
+      <section class="content-section wrap">
+        <div class="section-head compact">
+          <h2>新上架</h2>
+        </div>
+        <div class="card-grid" id="newGrid"></div>
+      </section>
+
+      <section class="content-section wrap">
+        <div class="section-head compact">
+          <h2>特輯頻道</h2>
+        </div>
+        <div class="bubble-row" id="channelBubbles"></div>
+      </section>
+
+      <section id="topicSections"></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>服務條款 ｜ 合作提案 ｜ 本網站已依台灣網站內容分級規定處理 ｜ Apple Store ｜ Google Play</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

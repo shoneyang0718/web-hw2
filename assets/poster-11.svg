@@ -1,0 +1,13 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' width='360' height='480' viewBox='0 0 360 480'>
+  <defs>
+    <linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#283618' />
+      <stop offset='100%' stop-color='#606c38' />
+    </linearGradient>
+  </defs>
+  <rect width='360' height='480' fill='url(#g)' />
+  <circle cx='300' cy='90' r='95' fill='rgba(255,255,255,0.18)' />
+  <rect x='26' y='332' width='308' height='122' rx='10' fill='rgba(0,0,0,0.34)'/>
+  <text x='40' y='378' fill='white' font-size='34' font-family='Arial, sans-serif' font-weight='700'>ANIME 11</text>
+  <text x='40' y='415' fill='white' font-size='17' font-family='Arial, sans-serif'>Key Visual Placeholder</text>
+</svg>
